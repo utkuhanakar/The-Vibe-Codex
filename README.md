@@ -4,9 +4,7 @@
 [![Vibe](https://img.shields.io/badge/Vibe_Coding-Enabled-00F7FF?style=for-the-badge)](#)
 [![Maintained](https://img.shields.io/badge/Maintained-2026-brightgreen?style=for-the-badge)](#)
 
-A massive, meticulously curated knowledge base for modern developers, system architects, and AI-assisted coders.
-
-This repository goes beyond simple link aggregation. It provides a comprehensive map of the software engineering ecosystem, comparative analyses of modern tools, and **real-world AI prompting strategies** for building scalable systems.
+GitHub repositories, tool comparisons and prompts I collected while learning AI-assisted development.
 
 ---
 
